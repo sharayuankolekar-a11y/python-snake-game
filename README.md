@@ -31,13 +31,13 @@ How to Run
 
 2. Clone the repository:
    
-   git clone YOUR_GITHUB_REPOSITORY_LINK
+   git clone https://github.com/sharayuankolekar-a11y/python-snake-game.git
 
 3. Open the project folder.
 
 4. Run:
    
-   python snake_game.py
+   python snake.py
 
 Learning Purpose
 
